@@ -44,7 +44,7 @@ Comprender el funcionamiento de la fotoresistencia, así como la conexión de la
 
 2. Debemos armar el circuito como se muestra en el siguiente diagrama. 
 
-![](https://goo.gl/photos/cTT1RNT6UGBx5KMS9)
+![Diagrama de la conexcion.]("https://image.ibb.co/jykUZv/Captura_de_pantalla_15.png" )
 
 3. De la parte del Arduino UNO ubicamos la parte análoga y del conector denominado A0 va a salir un cable así a la Protoboard aun extremo de nuestra fotoresistencia.
 4. El otro extremo de la fotoresistencia se conectará a la alimentación del positivo (recordar que la fotoresistencia no tiene polaridad.).  
