@@ -1,4 +1,4 @@
-# PRACTICA1: CONEXIÓN DE UNA FOTORESISTENCIA
+
 
 ## Descripción de la practica
 
@@ -18,8 +18,7 @@ Comprender el funcionamiento de la fotoresistencia, así como la conexión de la
 * 1 Resistencia de 1 kilo ohm
 
 ## Procedimiento
-1. Cargamos el programa en el Arduino UNO
- codigo que se implementa en el Arduino.
+1. Cargamos el programa en el Arduino UNO, código que se implementa en el Arduino.
 
 `` const int ledpin=13;
 `` const int ldrpin=A0;
@@ -41,10 +40,11 @@ Comprender el funcionamiento de la fotoresistencia, así como la conexión de la
 `` digitalWrite(ledpin,LOW);
 `` delay(100);
 `` }
+`` 
 
 2. Debemos armar el circuito como se muestra en el siguiente diagrama. 
 
- ![](https://photos.google.com/photo/AF1QipOXWUGnIckwQJv9XohkI02Tv8yL9mCdP9yPfVBO)
+![](https://goo.gl/photos/cTT1RNT6UGBx5KMS9)
 
 3. De la parte del Arduino UNO ubicamos la parte análoga y del conector denominado A0 va a salir un cable así a la Protoboard aun extremo de nuestra fotoresistencia.
 4. El otro extremo de la fotoresistencia se conectará a la alimentación del positivo (recordar que la fotoresistencia no tiene polaridad.).  
