@@ -16,7 +16,7 @@ Existen distintos tipos de sensores, cada uno con cualidades específicas de acu
 * Sensores Ultrasónicos: Son dispositivos que envían una señal ultrasónica, no audible para el ser humano, y, utilizando un micrófono adecuado, recibe el rebote de la señal sobre los objetos, detectando la distancia a la que se encuentran.
 * Sensores Magnéticos: Son dispositivos que detectan campos magnéticos, y utilizándolos como referencia, detectan objetos, aún a largas distancias.
 ## Objetivo
-Conocer un sensor de proximidad ultrasónico y probar su funcionamiento.
+Conocer un sensor de proximidad ultrasónico y probar su funcionamiento, así como conocer sus aplicaciones.
 ## Materiales
 * Una placa protoboard
 * Una placa Arduino UNO
