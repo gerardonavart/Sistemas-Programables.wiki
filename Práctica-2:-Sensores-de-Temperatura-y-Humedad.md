@@ -59,4 +59,4 @@ void loop() {
   Serial.print("\n"); 
 }
 ### Video en Youtube
-[Sensor de Presión](https://youtu.be/oY8KpXTa4yI)
+[Sensor de Temperatura y Humedad](https://youtu.be/oY8KpXTa4yI)
