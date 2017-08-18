@@ -74,9 +74,8 @@ int ping(int TriggerPin, int EchoPin) {
    distanciaCm = duracion * 10 / 292/ 2;   //Convertimos a distancia, en cm
    return distanciaCm; //Retornamos el valor obtenido en DISTANCIACM para que pueda ser utilizado dentro de la función LOOP, y el proceso se vuelve a repetir
 }
-
 ### Video en Youtube
-https://youtu.be/unTDfpwpvsI
+[Sensor de Proximidad](https://youtu.be/unTDfpwpvsI)
 
 
 
