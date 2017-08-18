@@ -22,10 +22,14 @@ Conocer un sensor de proximidad ultrasónico y probar su funcionamiento.
 * Una placa Arduino UNO
 * Un sensor de proximidad ultrasónico HC-SR04
 * Dos leds
+* Dos resistencias de 330 Ohms
 * Cables de conexión rápida
 * Cables para protoboard
 ## Procedimiento
-### Esquema de conexión.
+### Diagrama de conexión
+### Código de Programación en Arduino
+### Video en Youtube
+
 
 
 
