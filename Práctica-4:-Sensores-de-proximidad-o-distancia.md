@@ -76,7 +76,4 @@ int ping(int TriggerPin, int EchoPin) {
 }
 ### Video en Youtube
 [Sensor de Proximidad](https://youtu.be/unTDfpwpvsI)
-<iframe width="854" height="480" src="https://www.youtube.com/embed/unTDfpwpvsI" frameborder="0" allowfullscreen></iframe>
-
-
 
