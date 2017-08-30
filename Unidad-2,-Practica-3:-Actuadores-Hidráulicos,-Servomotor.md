@@ -24,4 +24,4 @@ Conocer un servomotor y probar su funcionamiento, así como conocer sus aplicaci
 ### Código de Programación Básico en Arduino
 --CODIGO ARDUINO
 ### Video en Youtube
-[Relevador](https://youtu.be/yIjeMSnPfiQ)
+[Servomotor](https://youtu.be/yIjeMSnPfiQ)
