@@ -25,7 +25,41 @@ Conocer un relevador y probar su funcionamiento, así como conocer sus aplicacio
 ### Diagrama de conexión
 ![Diagrama conexión relevador](https://image.ibb.co/im6ibk/Relevador.png)
 ### Código de Programación Básico en Arduino
---CODIGO ARDUINO
+const int pinSensor=3;
+
+const int pinTransistor=4;
+
+int estado;
+
+void setup() {
+
+  // put your setup code here, to run once:
+
+  pinMode(pinSensor, INPUT);
+
+  pinMode(pinTransistor, OUTPUT);
+
+  digitalWrite(pinTransistor, LOW);  
+
+}
+
+void loop() {
+
+  // put your main code here, to run repeatedly:
+
+  estado=digitalRead(pinSensor);      //lEEMOS EL ESTADO DEL SENSOR
+
+  if(estado==HIGH){                   //SI HAY MOVIMIENTO
+
+    digitalWrite(pinTransistor, HIGH);//ENCENDEMOS EN TRANSISTOR
+
+  } else {                             //SI NO HAY MOVIMIENTO
+
+    digitalWrite(pinTransistor, LOW); //APAGAMOS EL TRANSISTOR
+
+  }
+  
+}
 ### Video en Youtube
 [Relevador](https://youtu.be/g9sdNGNr6Bs)
 
