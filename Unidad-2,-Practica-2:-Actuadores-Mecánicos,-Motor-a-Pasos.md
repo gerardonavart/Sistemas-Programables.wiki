@@ -22,6 +22,25 @@ Conocer un motor a pasos y probar su funcionamiento, así como conocer sus aplic
 ### Diagrama de conexión
 ![Diagrama conexión stepper](https://image.ibb.co/gkHjz5/Pasos.jpg)
 ### Código de Programación Básico en Arduino
---CODIGO ARDUINO
+#include <Stepper.h>
+Stepper stepper(200, 8,9,10,11);
+
+void setup() {
+
+stepper.setSpeed(60);
+
+}
+
+void loop() {
+
+stepper.step(200);
+
+delay(1000);
+
+stepper.step(-200);
+
+delay(1000);
+
+}
 ### Video en Youtube
 [Relevador](https://youtu.be/g9sdNGNr6Bs)
