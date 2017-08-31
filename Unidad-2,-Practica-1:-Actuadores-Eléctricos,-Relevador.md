@@ -8,7 +8,16 @@
 * Erik Omar Cruz Moreno
 * Roman Doniz Castillo
 ## Descripción
---TEORIA
+# ACTUADORES
+Generan el movimiento de los elementos del robot según las órdenes dadas por la unidad de control. 
+Son capaces de generar una fuerza a partir de líquidos, de energía eléctrica y gaseosa
+### ACTUADORES ELÉCTRICOS
+Transforma las señales eléctricas en movimientos mecánicos.
+Proporciona fuerza para mover otro dispositivo mecánico.
+
+### RELEVADOR
+Los relevadores de control se diseñan para utilizarlos como dispositivos en circuitos piloto, en los circuitos de control de diferentes relevadores, contactores y otros dispositivos. Debido a sus requerimientos más bajos de corriente y voltaje de conmutación, los contactos pueden ser mucho más pequeños y tener menos separación. Su potencia de operación es relativamente baja y se pueden clasificar como relevadores de trabajo ligero,tipo sensible.
+
 ## Objetivo
 Conocer un relevador y probar su funcionamiento, así como conocer sus aplicaciones.
 ## Materiales
