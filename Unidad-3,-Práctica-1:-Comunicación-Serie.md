@@ -1,4 +1,4 @@
-# Actuadores Eléctricos - Relevador
+# Comunicación Serie
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
 ### Integrantes del Equipo:
 * Gerardo Nava Arteaga
@@ -8,67 +8,59 @@
 * Erik Omar Cruz Moreno
 * Roman Doniz Castillo
 ## Descripción
-# ACTUADORES
-Generan el movimiento de los elementos del robot según las órdenes dadas por la unidad de control. 
-Son capaces de generar una fuerza a partir de líquidos, de energía eléctrica y gaseosa
-### ACTUADORES ELÉCTRICOS
-Transforma las señales eléctricas en movimientos mecánicos.
-Proporciona fuerza para mover otro dispositivo mecánico.
-
-### RELEVADOR
-Los relevadores de control se diseñan para utilizarlos como dispositivos en circuitos piloto, en los circuitos de control de diferentes relevadores, contactores y otros dispositivos. Debido a sus requerimientos más bajos de corriente y voltaje de conmutación, los contactos pueden ser mucho más pequeños y tener menos separación. Su potencia de operación es relativamente baja y se pueden clasificar como relevadores de trabajo ligero,tipo sensible.
+# Comunicación Serie
+Es un  protocolo de comunicación entre dispositivos que está incluido de manera estándar en prácticamente cualquier dispositivo. Su funcionamiento es muy sencillo. El puerto serial envía y recibe bytes de información un bit a la vez. Típicamente, la comunicación serial se utiliza para transmitir fatos en formato ASCII. Los Arduino, también cuentan con puertos de comunicación seriales. Son conocidos como TX (Envío de Datos) y RX (Recepción de Datos). Dependiendo del modelo de la placa, puede tener uno o más pares de puertos seriales disponibles. Existen tres tipos de comunicación serial:
+* Simplex: Es una comunicación unidireccional, es decir, al comunicar dos Arduinos, un Arduino sólo envía datos y el otro sólo los recibe.
+* Half Dúplex: Es una comunicación bidireccional, pero solo una dirección a la vez. Es decir, que si un par de Arduinos quieren comunicarse, en un momento uno solo enviara datos y en otro momento, este mismo Arduino sólo recibirá datos.
+* Full Dúplex: Es una comunicación bidireccional, en la cual, si dos Arduinos quieren comunicarse, ambos pueden enviar y recibir datos a la vez.
 
 ## Objetivo
-Conocer un relevador y probar su funcionamiento, así como conocer sus aplicaciones.
+Conocer la comunicación serial en Arduino, así como conocer sus aplicaciones.
 ## Materiales
-* Una placa protoboard
 * Una placa Arduino UNO
-* Un sensor de movimiento
-* Un relevador
-* Una resistencia de 330 ohms.
-* Un foco de corriente alterna
-* Un transistor 
-* Cables de conexión rápida
-* Cables para protoboard
+* Un cable USB
+* Software de Consola PuTTY
 ## Procedimiento
-### Diagrama de conexión
-![Diagrama conexión relevador](https://image.ibb.co/im6ibk/Relevador.png)
 ### Código de Programación Básico en Arduino
-const int pinSensor=3;
+boolean v1=false;
+boolean v2=false;
 
-const int pinTransistor=4;
+int numero1=0;
+int numero2=0;
 
-int estado;
 
 void setup() {
-
-  // put your setup code here, to run once:
-
-  pinMode(pinSensor, INPUT);
-
-  pinMode(pinTransistor, OUTPUT);
-
-  digitalWrite(pinTransistor, LOW);  
+  Serial.begin(9600);
+  delay(1000);
+  Serial.print("Ingrese dos numeros");
 
 }
 
 void loop() {
-
-  // put your main code here, to run repeatedly:
-
-  estado=digitalRead(pinSensor);      //lEEMOS EL ESTADO DEL SENSOR
-
-  if(estado==HIGH){                   //SI HAY MOVIMIENTO
-
-    digitalWrite(pinTransistor, HIGH);//ENCENDEMOS EN TRANSISTOR
-
-  } else {                             //SI NO HAY MOVIMIENTO
-
-    digitalWrite(pinTransistor, LOW); //APAGAMOS EL TRANSISTOR
-
+  if(v1 && v2){
+    Serial.print("\nLa suma es  ");
+    Serial.print(numero1+numero2);
+    v1=false;
+    v2=false; 
   }
-  
+}
+void serialEvent(){
+  while(Serial.available()){
+    if(!v1){
+      numero1=Serial.readString().toInt();
+      Serial.print("\nPrimer numero:");
+      Serial.print(numero1);
+      v1=true;
+    }else{
+      if(!v2){
+        numero2=Serial.readString().toInt();
+        Serial.print("\nSegundo numero:");
+        Serial.print(numero2);
+        v2=true;
+      }
+    }
+  }
 }
 ### Video en Youtube
-[Relevador](https://youtu.be/g9sdNGNr6Bs)
+[Comunicación Serie con PuTTY](https://youtu.be/g9sdNGNr6Bs)
 
