@@ -1,4 +1,4 @@
-# Actuadores Eléctricos - Relevador
+# Comunicación Bluetooth
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
 ### Integrantes del Equipo:
 * Gerardo Nava Arteaga
@@ -8,67 +8,43 @@
 * Erik Omar Cruz Moreno
 * Roman Doniz Castillo
 ## Descripción
-# ACTUADORES
-Generan el movimiento de los elementos del robot según las órdenes dadas por la unidad de control. 
-Son capaces de generar una fuerza a partir de líquidos, de energía eléctrica y gaseosa
-### ACTUADORES ELÉCTRICOS
-Transforma las señales eléctricas en movimientos mecánicos.
-Proporciona fuerza para mover otro dispositivo mecánico.
-
-### RELEVADOR
-Los relevadores de control se diseñan para utilizarlos como dispositivos en circuitos piloto, en los circuitos de control de diferentes relevadores, contactores y otros dispositivos. Debido a sus requerimientos más bajos de corriente y voltaje de conmutación, los contactos pueden ser mucho más pequeños y tener menos separación. Su potencia de operación es relativamente baja y se pueden clasificar como relevadores de trabajo ligero,tipo sensible.
-
+# Bluetooth
+Es una especificación de comunicación que posibilita la transmisión de voz y datos entre diferentes dispositivos, mediante un enlace de radiofracuencia en la banda de 2.4 GHz. Este protocolo está diseñado específicamente a los dispositivos de bajo consumo, que requieren corto alcance de emisión y basados en transceptores de bajo costo. El bluetooth es utilizado actualmente en un gran número de dispositivos electrónicos, tales como smartphones, impresoras, auriculares, módems, wearables, entre otros.
 ## Objetivo
-Conocer un relevador y probar su funcionamiento, así como conocer sus aplicaciones.
+Conocer un módulo de bluetooth, conocer su funcionamiento, el protocolo de comunicación, así como conocer sus aplicaciones.
 ## Materiales
 * Una placa protoboard
 * Una placa Arduino UNO
-* Un sensor de movimiento
-* Un relevador
-* Una resistencia de 330 ohms.
-* Un foco de corriente alterna
-* Un transistor 
+* Un módulo bluetooth HC-05
 * Cables de conexión rápida
-* Cables para protoboard
+* Aplicación Móvil "Arduino Bluetooth Controller"
 ## Procedimiento
 ### Diagrama de conexión
 ![Diagrama conexión relevador](https://image.ibb.co/im6ibk/Relevador.png)
-### Código de Programación Básico en Arduino
-const int pinSensor=3;
+### Código de Programación (Configuración) en Arduino
+`#include <SoftwareSerial.h>   // Incluimos la librería  SoftwareSerial  `
+`SoftwareSerial BT(10,11);    // Definimos los pines RX y TX del Arduino conectados al Bluetooth`
 
-const int pinTransistor=4;
-
-int estado;
-
-void setup() {
-
-  // put your setup code here, to run once:
-
-  pinMode(pinSensor, INPUT);
-
-  pinMode(pinTransistor, OUTPUT);
-
-  digitalWrite(pinTransistor, LOW);  
-
-}
-
-void loop() {
-
-  // put your main code here, to run repeatedly:
-
-  estado=digitalRead(pinSensor);      //lEEMOS EL ESTADO DEL SENSOR
-
-  if(estado==HIGH){                   //SI HAY MOVIMIENTO
-
-    digitalWrite(pinTransistor, HIGH);//ENCENDEMOS EN TRANSISTOR
-
-  } else {                             //SI NO HAY MOVIMIENTO
-
-    digitalWrite(pinTransistor, LOW); //APAGAMOS EL TRANSISTOR
-
-  }
+`void setup(){`
+  `Serial.begin(9600);   // Inicializamos  el puerto serie  `
+   `BT.begin(38400);       // Inicializamos el puerto serie BT (Para Modo AT 2)`
+  `Serial.println("Esperando comando ");`
+`} `
+ 
+`void loop()`
+`{`
+  `if(BT.available())    // Si llega un dato por el puerto BT se envía al monitor serial`
+  `{`
+    `Serial.write(BT.read());`
+  `}`
+ 
+  `if(Serial.available())  // Si llega un dato por el monitor serial se envía al puerto BT`
+  `{`
+     `BT.write(Serial.read());`
+  `}`
   
-}
+`}`
+
 ### Video en Youtube
 [Relevador](https://youtu.be/g9sdNGNr6Bs)
 
