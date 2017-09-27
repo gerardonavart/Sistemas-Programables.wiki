@@ -10,7 +10,6 @@
 * Grupo en general
 
 ## Descripción
-# Comunicación Serial:
 En esta práctica, aplicamos los conocimientos adquiridos durante la primera práctica de esta unidad, para poder comunicar un Arduino MEGA, que funcionaría como Maestro, con tres Arduino UNO, que funcionarían como Esclavos, utilizando la comunicación serial, aprovechando los 3 pares de puertos seriales en el Arduino MEGA.
 
 La práctica funciona de la siguiente manera:
