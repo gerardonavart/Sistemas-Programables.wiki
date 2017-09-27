@@ -45,5 +45,5 @@ Conocer un módulo de bluetooth, conocer su funcionamiento, el protocolo de comu
 `}`
 
 ### Video en Youtube
-[Relevador](https://youtu.be/g9sdNGNr6Bs)
+[Módulo Bluetooth HC-06](https://youtu.be/7HWWXL_O1wU)
 
