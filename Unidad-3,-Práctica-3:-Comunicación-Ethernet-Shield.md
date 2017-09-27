@@ -125,5 +125,5 @@ Conocer una interfaz Ethernet, conocer el protocolo de comunicación y probar su
 `}`
 
 ### Video en Youtube
-[Relevador](https://youtu.be/g9sdNGNr6Bs)
+[Ethernet Shield Arduino](https://youtu.be/ZBBBBOAc8ss)
 
