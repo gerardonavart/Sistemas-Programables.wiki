@@ -8,7 +8,6 @@
 * Erik Omar Cruz Moreno
 * Roman Doniz Castillo
 ## Descripción
-# WiFi
 Es un protocolo de conexión de dispositivos electrónicos de forma inalámbrica. Permite que dichos dispositivos se conecten a Internet a través de un punto de acceso de red inalámbrica, aunque tambien se puede utilizar para comunicar dispositivos sin la necesidad de tener acceso directo a internet. Este protocolo de comunicación fué concebido bajo la necesidad de establecer un mecanismo de conexión inalámbrica que fuera compatible con diferentes dispositivos.
 Para esta práctica, se pueden utilizar dos tipos de dispositivos para comunicación WiFi:
 * WiFi Shield Arduino: Similar al Shield utilizado para la conexión utilizando el protocolo Ethernet, permite crear un servidor web, funcionar como cliente, o ambos, utilizando el IDE de Arduino para ser programado. De cierta manera es más facil de utilizar, al funcionar bajo el mismo lenguaje de programación de un Arduino normal, siendo necesarias solo unas cuantas librerias. La principal desventaja de este dispositivo, es su alto costo.
