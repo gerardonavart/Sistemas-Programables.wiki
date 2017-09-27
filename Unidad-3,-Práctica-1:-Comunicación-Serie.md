@@ -62,5 +62,5 @@ Conocer la comunicación serial en Arduino, así como conocer sus aplicaciones.
 `}`
 
 ### Video en Youtube
-[Comunicación Serie con PuTTY](https://youtu.be/g9sdNGNr6Bs)
+[Comunicación Serie con PuTTY](https://youtu.be/ru87GZSojVE)
 
