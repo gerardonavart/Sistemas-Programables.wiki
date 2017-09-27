@@ -229,5 +229,5 @@ Probar el funcionamiento de la comunicación serial entre Arduinos.
 
 
 ### Video en Youtube
-[Relevador](https://youtu.be/g9sdNGNr6Bs)
+[Conexión de 4 Arduinos (Un maestro y tres esclavos) - Comunicación Serial](https://youtu.be/Z9q-bn_S6rU)
 
