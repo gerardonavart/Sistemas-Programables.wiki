@@ -20,7 +20,7 @@ Conocer un módulo de bluetooth, conocer su funcionamiento, el protocolo de comu
 * Aplicación Móvil "Arduino Bluetooth Controller"
 ## Procedimiento
 ### Diagrama de conexión
-![Diagrama conexión relevador](https://image.ibb.co/im6ibk/Relevador.png)
+![Diagrama conexión módulo Bluetooth HC-05](https://image.ibb.co/cv0EjQ/Bluetooth_HC_05.png)
 ### Código de Programación (Configuración) en Arduino
 `#include <SoftwareSerial.h>   // Incluimos la librería  SoftwareSerial  `
 `SoftwareSerial BT(10,11);    // Definimos los pines RX y TX del Arduino conectados al Bluetooth`
