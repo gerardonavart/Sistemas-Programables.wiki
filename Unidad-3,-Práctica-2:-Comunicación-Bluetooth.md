@@ -1,12 +1,5 @@
 # Comunicación Bluetooth
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 Es una especificación de comunicación que posibilita la transmisión de voz y datos entre diferentes dispositivos, mediante un enlace de radiofracuencia en la banda de 2.4 GHz. Este protocolo está diseñado específicamente a los dispositivos de bajo consumo, que requieren corto alcance de emisión y basados en transceptores de bajo costo. El bluetooth es utilizado actualmente en un gran número de dispositivos electrónicos, tales como smartphones, impresoras, auriculares, módems, wearables, entre otros.
 ## Objetivo
