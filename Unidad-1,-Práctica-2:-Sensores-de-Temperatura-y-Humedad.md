@@ -1,12 +1,5 @@
 # Sensores de Temperatura y Humedad
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 Son los dispositivos que trasforman los cambios de temperatura en cambios en señales eléctricas que son procesados por equipos eléctricos o electrónicos.
 Hay tres tipos de sensores de temperatura, los termistores, los RTD y los termopares.
