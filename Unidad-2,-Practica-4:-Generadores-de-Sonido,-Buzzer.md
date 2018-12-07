@@ -1,12 +1,5 @@
 # Generadores de Sonido - Buzzers
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 Un zumbador, o buzzer, es un transductor electroacústico que produce un sonido o zumbido continuo o intermitente de un mismo tono (generalmente agudo). Sirve como mecanismo de señalización o aviso y se utiliza en múltiples sistemas, como en automóviles o en electrodomésticos, incluidos los despertadores.
 Existen distintos tipos de zumbadores, cada uno con cualidades específicas de acuerdo al principio que utilicen.
