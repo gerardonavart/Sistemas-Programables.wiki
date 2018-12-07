@@ -1,12 +1,5 @@
 # Sensores de Proximidad / Distancia
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 Un sensor de proximidad o distancia, es un dispositivo transductor que detecta objetos mediante el envío y recepción de señales o el magnetismo, dependiendo del principio físico que utilicen.
 Existen distintos tipos de sensores, cada uno con cualidades específicas de acuerdo al principio físico que utilicen.
