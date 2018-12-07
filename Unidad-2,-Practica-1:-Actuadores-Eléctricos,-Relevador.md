@@ -1,12 +1,5 @@
 # Actuadores Eléctricos - Relevador
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 # ACTUADORES
 Generan el movimiento de los elementos del robot según las órdenes dadas por la unidad de control. 
