@@ -1,12 +1,5 @@
 # Sensores de Presión
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 Son dispositivos que miden la presión que se ejerce sobre un área determinada y la mide en unidades, cada vez que se ejerce o produce una delfexión, distorsión o cambio de volumen o dimensión. Pueden responder a la presión de un vacío perfecto (sensores de presión absoluta), a la presión atmosférica (sensores de presión manométrica), o a la presión de un segundo sistema (sensores de presión diferencial).
 Existen distintos tipos de sensores:
