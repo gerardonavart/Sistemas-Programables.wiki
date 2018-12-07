@@ -1,12 +1,5 @@
 # Módulo WiFi ESP8266
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 Es un protocolo de conexión de dispositivos electrónicos de forma inalámbrica. Permite que dichos dispositivos se conecten a Internet a través de un punto de acceso de red inalámbrica, aunque tambien se puede utilizar para comunicar dispositivos sin la necesidad de tener acceso directo a internet. Este protocolo de comunicación fué concebido bajo la necesidad de establecer un mecanismo de conexión inalámbrica que fuera compatible con diferentes dispositivos.
 Para esta práctica, se pueden utilizar dos tipos de dispositivos para comunicación WiFi:
