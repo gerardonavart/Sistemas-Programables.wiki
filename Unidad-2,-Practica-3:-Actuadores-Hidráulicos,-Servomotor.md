@@ -1,12 +1,5 @@
 # Actuadores Hidráulicos - Servomotor
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
 ## Descripción
 Un **actuador** es un dispositivo capaz de transformar energía hidráulica, neumática o eléctrica en la activación de un proceso con la finalidad de generar un efecto sobre un proceso automatizado. 
 Se basan, para su funcionamiento, en la presión ejercida por un líquido, generalmente un tipo de aceite. Las maquinas que normalmente se encuentran conformadas por **actuadores hidráulicos** tienen mayor velocidad y mayor resistencia mecánica y son de gran tamaño, por ello, son usados para aplicaciones donde requieran de una carga pesada. 
