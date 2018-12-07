@@ -1,13 +1,5 @@
 # Práctica Final - Comunicación de un Arduino Maestro con 3 Esclavos
 ## Sistemas Programables | Ingeniería en Sistemas Computacionales | Instituto Tecnológico Superior de Huichapan
-### Integrantes del Equipo:
-* Gerardo Nava Arteaga
-* Edwin Alan Segovia Rivera
-* Carlos Javier Doniz Castillo
-* Oziel Hernández Hernández
-* Erik Omar Cruz Moreno
-* Roman Doniz Castillo
-* Grupo en general
 
 ## Descripción
 En esta práctica, aplicamos los conocimientos adquiridos durante la primera práctica de esta unidad, para poder comunicar un Arduino MEGA, que funcionaría como Maestro, con tres Arduino UNO, que funcionarían como Esclavos, utilizando la comunicación serial, aprovechando los 3 pares de puertos seriales en el Arduino MEGA.
